@@ -1,0 +1,91 @@
+# Java
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# BlueJ files
+package.bluej
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+*.db
+
+# virtual machine crash logs, see http://www.oracle.com/technetwork/java/javase/troubleshoot/index.html#gb951
+hs_err_pid*
+replay_pid*
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/resources/
+!**/src/test/resources/
+
+### Visual Studio Code ###
+.vscode/
+.history/
+*.code-workspace
+
+### Eclipse ###
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# External tool builders
+.externalToolBuilders/
+
+# Locally stored "Eclipse launch configurations"
+*.launch
+
+# PyDev specific eclipse
+*.pydevproject
+
+# CDT-specific eclipse
+.cproject
+
+# JDT-specific eclipse (Eclipse Java Development Tools)
+.classpath
+
+# Java indexing
+.factorypath
+
+# PDT-specific eclipse
+.buildpath
+
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+Network Trash Folder
+Temporary Items
+.apdisk
+Thumbs.db
+desktop.ini
+
+# Project specific
+submission.zip
+past_submissions/
+chronical_paths
